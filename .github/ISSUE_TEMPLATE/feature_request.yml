@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an idea or improvement for Spam Blaster.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: What are you trying to do that is hard or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or change you have in mind.
+    validations:
+      required: true
+  - type: dropdown
+    id: mail-app
+    attributes:
+      label: Which mail app is this about?
+      options:
+        - New Outlook (Windows, web, or Mac)
+        - Classic Outlook for Windows
+        - Apple Mail
+        - Thunderbird
+        - The dashboard / daemon
+        - Not app-specific
+    validations:
+      required: false

@@ -1,0 +1,55 @@
+name: Bug report
+description: Report something that is not working in Spam Blaster.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Spam Blaster. Please do not include passwords,
+        full email addresses, or message contents. A sender name or a domain is
+        enough.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make it happen?
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: false
+  - type: dropdown
+    id: mail-app
+    attributes:
+      label: Mail app
+      options:
+        - New Outlook (Windows, web, or Mac)
+        - Classic Outlook for Windows
+        - Apple Mail
+        - Thunderbird
+        - Not app-specific
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: e.g. Windows 11, macOS 15
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Spam Blaster version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: false
